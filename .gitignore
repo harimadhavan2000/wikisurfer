@@ -1,0 +1,51 @@
+# Wikipedia data files (large SQL dumps)
+data/
+*.sql
+*.sql.gz
+*.sql.bz2
+
+# Parquet output files
+workspace/
+*.parquet
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Neo4j
+.neo4j/
+
+# Environment
+.env
+
+# Temporary files
+*.tmp
+*.temp
+scratch/
+temp/
